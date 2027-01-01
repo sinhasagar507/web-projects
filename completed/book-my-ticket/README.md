@@ -45,7 +45,7 @@ The focus is backend correctness and integration with the starter code. Frontend
 ## Repository Layout
 
 ```text
-book-my-ticket-main/
+book-my-ticket/
 |-- README.md
 |-- index.html
 |-- index.mjs
