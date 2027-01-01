@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1,000,000 Checkboxes</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top">
+        <h1>1,000,000 Checkboxes</h1>
+        <a id="login" href="/auth/login" hidden>Sign in with Google</a>
+        <form id="logout" action="/auth/logout" method="post" hidden>
+          <span id="user-name"></span>
+          <button>Sign out</button>
+        </form>
+      </div>
+      <div class="stats">
+        <span><span id="status-dot" class="dot"></span><span id="status">connecting…</span></span>
+        <span><b id="checked-count">0</b> checked</span>
+        <span><b id="online-count">0</b> online</span>
+      </div>
+      <div id="notice" class="notice" role="status" hidden></div>
+    </header>
+    <main id="grid"></main>
+
+    <!-- Served automatically by the Socket.IO server -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/client.js"></script>
+  </body>
+</html>
