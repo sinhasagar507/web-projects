@@ -90,7 +90,7 @@ img, svg {
     width: 100%;
     height: var(--header-height);
     background: rgb(19, 18, 10); 
-    backdrop-filter: blur(12px); */
+    backdrop-filter: blur(12px);
     border-bottom: none;
     z-index: 1000;
     display: flex;
